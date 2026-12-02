@@ -6,6 +6,14 @@ I'm a software engineer based in Lagos, Nigeria who builds web products, mostly 
 
 ## Side projects
 
+**⚙️ Inside the Engine**
+
+A SQL engine you can watch run. Type a query and follow it through the lexer, the AST, the query planner, the B-tree pages it reads, the WAL frames a write produces, and the rows that come back. Nothing is simulated: the same engine source that powers the CLI runs in the browser through an in-memory file system. Built with JavaScript, Vite and a database engine written from scratch. Try it at [aphoe4x.github.io/inside-the-engine](https://aphoe4x.github.io/inside-the-engine/).
+
+**📡 Job radar**
+
+A free job radar for Nigeria-based applicants. It pulls worldwide-remote roles from eight public APIs and feeds, drops the ones that won't hire here, and ranks the rest by fit and recency. Built with Laravel and FrankenPHP, deployed as a container on Vercel, with a static mirror on GitHub Pages. Live at [job-radar-ivory-one.vercel.app/jobs](https://job-radar-ivory-one.vercel.app/jobs).
+
 **<img src="https://aphoe4x.github.io/portfolio/assets/projects/whot.svg" alt="" width="16" height="16" /> Whot**
 
 A Nigerian Whot card game with a rules engine and realtime multiplayer rooms with room codes. Play alone against the computer, or open a room and share the code with a friend. Built with JavaScript, Node.js and Socket.IO, with the game server in Docker. Play it live at [https://naija-whot.start.ng/](https://naija-whot.start.ng/).
