@@ -4,35 +4,31 @@ I'm a software engineer based in Lagos, Nigeria who builds web products, mostly 
 
 🌐 **Portfolio:** [aphoe4x.github.io/portfolio/](https://aphoe4x.github.io/portfolio/)
 
-## Side projects
+📄 **CV:** [aphoe4x.github.io/cv.pdf](https://aphoe4x.github.io/cv.pdf)
 
-**⚙️ Inside the Engine**
+## Selected work
 
-A SQL engine you can watch run. Type a query and follow it through the lexer, the AST, the query planner, the B-tree pages it reads, the WAL frames a write produces, and the rows that come back. Nothing is simulated: the same engine source that powers the CLI runs in the browser through an in-memory file system. Built with JavaScript, Vite and a database engine written from scratch. Try it at [aphoe4x.github.io/inside-the-engine](https://aphoe4x.github.io/inside-the-engine/).
-
-**📡 Job radar**
-
-A free job radar for Nigeria-based applicants. It pulls worldwide-remote roles from eight public APIs and feeds, drops the ones that won't hire here, and ranks the rest by fit and recency. Built with Laravel and FrankenPHP, deployed as a container on Vercel, with a static mirror on GitHub Pages. Live at [job-radar-ivory-one.vercel.app/jobs](https://job-radar-ivory-one.vercel.app/jobs).
-
-**<img src="https://aphoe4x.github.io/portfolio/assets/projects/whot.svg" alt="" width="16" height="16" /> Whot**
-
-A Nigerian Whot card game with a rules engine and realtime multiplayer rooms with room codes. Play alone against the computer, or open a room and share the code with a friend. Built with JavaScript, Node.js and Socket.IO, with the game server in Docker. Play it live at [https://naija-whot.start.ng/](https://naija-whot.start.ng/).
+Five things I shipped. See the full [portfolio](https://aphoe4x.github.io/portfolio/#work) or [all repositories](https://github.com/Aphoe4x?tab=repositories).
 
 **<img src="https://aphoe4x.github.io/portfolio/assets/projects/ziki.svg" alt="" width="16" height="16" /> Ziki**
 
-An issue tracker built at HNG15 where AI agents claim work and submit pull requests with test proof, and humans gate the merges. It has an agent work feed, agent classes with escalating permissions and a shared mistake registry. Built with Next.js, React, TypeScript, Tailwind, Prisma and PostgreSQL. Live at [ziki.dev](https://ziki.dev).
+Issue tracker where AI agents claim work and submit pull requests with test proof. [Live site](https://ziki.dev).
+
+**<img src="https://aphoe4x.github.io/portfolio/assets/projects/whot.svg" alt="" width="16" height="16" /> Whot**
+
+Nigerian card game with a rules engine, an AI opponent and realtime rooms. [Live site](https://naija-whot.start.ng/) and [code](https://github.com/Aphoe4x/whot).
 
 **<img src="https://aphoe4x.github.io/portfolio/assets/projects/shop-192.png" alt="" width="16" height="16" /> shop-website**
 
-Built with React, Node.js, Express and Supabase. It has a product catalogue, cart, checkout and orders, Google sign-in, product reviews and a WhatsApp contact channel. There is also an installable PWA and an Expo mobile app that uses the same API. Live at [shop-website-dun.vercel.app](https://shop-website-dun.vercel.app).
+Online shop with a catalogue, cart, checkout, orders and Google sign-in. [Live site](https://shop-website-dun.vercel.app) and [code](https://github.com/Aphoe4x/shop-website).
 
 **<img src="https://aphoe4x.github.io/portfolio/assets/projects/book.svg" alt="" width="16" height="16" /> Book with Aphoe**
 
-A multi-company booking marketplace built with Laravel. Companies publish their services and prices, clients browse, compare and book available slots in one place. It has role based access, server-side pricing and slot conflict prevention at the database layer. Live at [book-with-aphoe.onrender.com](https://book-with-aphoe.onrender.com).
+Booking marketplace where companies publish services and clients book slots. [Live site](https://book-with-aphoe.onrender.com) and [code](https://github.com/Aphoe4x/mini-booking-system).
 
 **<img src="https://aphoe4x.github.io/portfolio/assets/projects/todo.svg" alt="" width="16" height="16" /> Todo List**
 
-Written in vanilla HTML, CSS and JavaScript with no build step and no backend. It has tasks with priorities and due dates, filters, a calendar, a drag and drop kanban board, a Pomodoro timer and dark mode. Live at [todo-list-afolabi.netlify.app](https://todo-list-afolabi.netlify.app).
+Vanilla JavaScript app with tasks, a calendar, a kanban board and a Pomodoro timer. [Live site](https://todo-list-afolabi.netlify.app) and [code](https://github.com/Aphoe4x/todo-list).
 
 ## At HNG15
 
