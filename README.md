@@ -32,7 +32,9 @@ Vanilla JavaScript app with tasks, a calendar, a kanban board and a Pomodoro tim
 
 ## At HNG15
 
-I built and shipped AI product features end to end: Ziki, an issue tracker where AI agents do the work and humans review it (live at ziki.dev), an e-commerce application (React, Node.js, Supabase), containerized PHP services (Docker, Render), and structured docs (PRDs, AGENTS.md, deployment checklists). The program ended in November 2026 and I finished as a finalist.
+I built and shipped AI product features end to end: Ziki, an issue tracker where AI agents do the work and humans review it (live at ziki.dev), an e-commerce application (React, Node.js, Supabase), containerized PHP services (Docker, Render), and structured docs (PRDs, AGENTS.md, deployment checklists). The program ended in November 2026 and I finished as a finalist. Earned the HNG AI Cohort Finalist Certificate (2026) with an A+ grade, Top 70 out of 13,000 registered interns.
+
+<p align="center"><a href="https://github.com/Aphoe4x/Aphoe4x/blob/main/img/hng-certificate.png"><img src="img/hng-certificate.png" alt="HNG AI Cohort Finalist Certificate awarded to Afolabi Abdulbasit O." width="520"></a></p>
 
 ## Stack
 
