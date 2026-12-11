@@ -10,29 +10,12 @@ I'm a software engineer in Lagos, Nigeria. I build web products mainly with PHP 
 
 A few things I have worked on. See the full [portfolio](https://aphoe4x.github.io/portfolio/#work) or [all repositories](https://github.com/Aphoe4x?tab=repositories).
 
-**<img src="https://aphoe4x.github.io/portfolio/assets/projects/ziki.svg" alt="" width="16" height="16" /> Ziki**
-
-Contributed to this issue tracker where AI agents claim work and submit pull requests with test proof. [Live site](https://ziki.dev).
-
-**<img src="https://aphoe4x.github.io/portfolio/assets/projects/whot.svg" alt="" width="16" height="16" /> Whot**
-
-Nigerian card game with a rules engine, an AI opponent and realtime rooms. [Live site](https://naija-whot.start.ng/) and [code](https://github.com/Aphoe4x/whot).
-
-**Learncraft**
-
-Laravel course platform where tutors publish lessons, study materials and quizzes, and students track progress. [Code](https://github.com/Aphoe4x/Learncraft).
-
-**<img src="https://aphoe4x.github.io/portfolio/assets/projects/shop-192.png" alt="" width="16" height="16" /> shop-website**
-
-Online shop with a catalogue, cart, checkout, orders and Google sign-in. [Live site](https://shop-website-dun.vercel.app) and [code](https://github.com/Aphoe4x/shop-website).
-
-**<img src="https://aphoe4x.github.io/portfolio/assets/projects/book.svg" alt="" width="16" height="16" /> Book with Aphoe**
-
-Booking marketplace where companies publish services and clients book slots. [Live site](https://book-with-aphoe.onrender.com) and [code](https://github.com/Aphoe4x/mini-booking-system).
-
-**<img src="https://aphoe4x.github.io/portfolio/assets/projects/todo.svg" alt="" width="16" height="16" /> Todo List**
-
-Vanilla JavaScript app with tasks, a calendar, a kanban board and a Pomodoro timer. [Live site](https://todo-list-afolabi.netlify.app) and [code](https://github.com/Aphoe4x/todo-list).
+- **Ziki:** Contributed to this issue tracker where AI agents claim work and submit pull requests with test proof. [Live site](https://ziki.dev)
+- **Whot:** Nigerian card game with a rules engine, an AI opponent and realtime rooms. [Live site](https://naija-whot.start.ng/) and [code](https://github.com/Aphoe4x/whot)
+- **Learncraft:** Laravel course platform where tutors publish lessons, study materials and quizzes, and students track progress. [Code](https://github.com/Aphoe4x/Learncraft)
+- **shop-website:** Online shop with a catalogue, cart, checkout, orders and Google sign-in. [Live site](https://shop-website-dun.vercel.app) and [code](https://github.com/Aphoe4x/shop-website)
+- **Book with Aphoe:** Booking marketplace where companies publish services and clients book slots. [Live site](https://book-with-aphoe.onrender.com) and [code](https://github.com/Aphoe4x/mini-booking-system)
+- **Todo List:** Vanilla JavaScript app with tasks, a calendar, a kanban board and a Pomodoro timer. [Live site](https://todo-list-afolabi.netlify.app) and [code](https://github.com/Aphoe4x/todo-list)
 
 ## At HNG15
 
